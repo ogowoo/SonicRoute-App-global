@@ -1,0 +1,36 @@
+<resources>
+    <string name="audio_app_output">App output</string>
+    <string name="audio_players_empty">No active media players.</string>
+    <string name="audio_players_access">Player controls need notification access.</string>
+    <string name="preview_options_label">Test tone settings</string>
+    <string name="preview_options_muted">Test tone muted</string>
+    <string name="audio_bluetooth_devices">Bluetooth devices</string>
+    <string name="audio_browse_apps">Browse installed apps</string>
+    <string name="audio_all_matches">Show all matches (%1$d)</string>
+    <string name="audio_change_app">Change app</string>
+    <string name="audio_route_more">More options</string>
+    <string name="audio_route_access">Set up Shizuku or root access</string>
+    <string name="audio_catalog_empty">No apps available to select.</string>
+    <string name="audio_outputs_empty">No audio outputs available.</string>
+    <string name="audio_close">Close</string>
+
+    <string name="global_route_title">Global rule</string>
+    <string name="global_route_desc">Exception apps get an exclusive output; every other app (including newly installed ones) automatically uses the default output. When several apps play at once the exception wins and the rest follow the system media output, so point that at the default device too. Needs Shizuku or root.</string>
+    <string name="global_route_default">Default output (other apps)</string>
+    <string name="global_route_exclusive">Exclusive output (exception apps)</string>
+    <string name="global_route_exceptions">Exception apps (%1$d)</string>
+    <string name="global_route_pick_apps">Choose exception apps</string>
+    <string name="global_route_search_apps">Search by app name or package</string>
+    <string name="global_route_enable">Save and enable</string>
+    <string name="global_route_disable">Disable global rule</string>
+    <string name="global_route_saved">Global rule enabled</string>
+    <string name="global_route_failed">Could not save: a device identity cannot be pinned down, or default and exclusive are the same device. Bluetooth devices must be paired.</string>
+    <string name="global_route_no_devices">No output devices available. Connect a Bluetooth device first.</string>
+    <string name="global_route_status_waiting">Enabled, waiting for an app to play…</string>
+    <string name="global_route_status_routing">Enabled, routing: %1$s</string>
+    <string name="global_route_status_satisfied">Enabled, current app is already on its target device.</string>
+    <string name="global_route_status_backend">Enabled, waiting for Shizuku/root…</string>
+    <string name="global_route_status_device">Enabled, waiting for the target device…</string>
+    <string name="global_route_status_error">Enabled, last routing failed (%1$s); retries when playback changes.</string>
+    <string name="global_route_status_off">Not enabled.</string>
+</resources>

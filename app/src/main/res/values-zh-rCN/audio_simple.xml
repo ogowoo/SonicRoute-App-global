@@ -1,0 +1,36 @@
+<resources>
+    <string name="audio_app_output">应用输出</string>
+    <string name="audio_players_empty">暂无活跃的播放器。</string>
+    <string name="audio_players_access">控制播放器需要通知使用权。</string>
+    <string name="preview_options_label">试听设置</string>
+    <string name="preview_options_muted">试听已静音</string>
+    <string name="audio_bluetooth_devices">蓝牙设备</string>
+    <string name="audio_browse_apps">浏览已安装的应用</string>
+    <string name="audio_all_matches">查看全部 %1$d 个结果</string>
+    <string name="audio_change_app">更换应用</string>
+    <string name="audio_route_more">更多选项</string>
+    <string name="audio_route_access">设置 Shizuku 或 Root 权限</string>
+    <string name="audio_catalog_empty">暂无可选应用。</string>
+    <string name="audio_outputs_empty">暂无可用的音频输出。</string>
+    <string name="audio_close">关闭</string>
+
+    <string name="global_route_title">全局规则</string>
+    <string name="global_route_desc">例外应用独占一个输出，其余应用（包括新装的）自动走默认输出，不用逐个改。多个应用同时播放时例外应用优先，其余跟随系统媒体输出，建议把系统媒体输出也设为默认设备。需要 Shizuku 或 Root。</string>
+    <string name="global_route_default">默认输出（其余应用）</string>
+    <string name="global_route_exclusive">独占输出（例外应用）</string>
+    <string name="global_route_exceptions">例外应用（%1$d）</string>
+    <string name="global_route_pick_apps">选择例外应用</string>
+    <string name="global_route_search_apps">按应用名或包名搜索</string>
+    <string name="global_route_enable">保存并启用</string>
+    <string name="global_route_disable">停用全局规则</string>
+    <string name="global_route_saved">全局规则已启用</string>
+    <string name="global_route_failed">保存失败：设备身份无法确认，或默认与独占选了同一设备。蓝牙设备需已配对。</string>
+    <string name="global_route_no_devices">没有可用输出设备，先连接蓝牙设备再来。</string>
+    <string name="global_route_status_waiting">已启用，等待应用播放…</string>
+    <string name="global_route_status_routing">已启用，正在路由：%1$s</string>
+    <string name="global_route_status_satisfied">已启用，当前应用已在目标设备上。</string>
+    <string name="global_route_status_backend">已启用，等待 Shizuku/Root 就绪…</string>
+    <string name="global_route_status_device">已启用，等待目标设备接入…</string>
+    <string name="global_route_status_error">已启用，上次路由失败（%1$s），播放状态变化后重试。</string>
+    <string name="global_route_status_off">未启用。</string>
+</resources>

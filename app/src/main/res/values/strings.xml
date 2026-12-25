@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">SonicRoute</string>
+    <string name="backend_standard">Standard</string>
+    <string name="backend_shizuku_shell">Shizuku Shell</string>
+    <string name="backend_shizuku_root">Shizuku Root</string>
+    <string name="backend_direct_root">Direct Root</string>
+    <string name="state_unchecked">Tap to check</string>
+    <string name="state_unavailable">Unavailable</string>
+    <string name="state_incompatible">Unsupported service</string>
+    <string name="state_needs_auth">Tap to authorize</string>
+    <string name="state_verifying">Checking authorization…</string>
+    <string name="state_ready">Identity verified</string>
+    <string name="state_denied">Authorization denied</string>
+    <string name="state_lost">Service disconnected</string>
+    <string name="state_failed">Check failed</string>
+    <string name="state_timed_out">Check timed out</string>
+
+    <string name="lan_fgs_active">FGS active</string>
+    <string name="lan_fgs_off">FGS off</string>
+    <string name="lan_nsd_off">inactive</string>
+    <string name="action_lan_start">Start receiver</string>
+    <string name="action_lan_stop">Stop receiver</string>
+    <string name="action_pair_open">Pair a computer</string>
+    <string name="action_pair_close">Close pairing</string>
+    <string name="lan_pending_confirm">Confirm pairing with PC "%1$s"?\nWindows SPKI SHA-256:\n%2$s</string>
+    <string name="action_pair_confirm">Confirm Pair</string>
+    <string name="action_pair_reject">Reject</string>
+    <string name="lan_peer_online">Connected</string>
+    <string name="lan_peer_offline">Offline</string>
+    <string name="action_revoke_peer">Revoke</string>
+
+    <string name="none_label">None</string>
+    <string name="bt_unsupported">Bluetooth: hardware unavailable</string>
+    <string name="bt_needs_permission">Allow nearby devices to see paired Bluetooth audio devices.</string>
+    <string name="bt_permission_denied">Bluetooth permission denied; using system audio output callbacks and system Bluetooth settings only.</string>
+    <string name="bt_disabled">Bluetooth: adapter is off</string>
+    <string name="bt_status_ready">Bluetooth connected: %1$s · Bonded audio (%2$d): %3$s</string>
+    <string name="action_grant_bt">Allow nearby devices</string>
+    <string name="action_bt_settings">Bluetooth settings</string>
+    <string name="action_refresh">Refresh</string>
+
+    <string name="action_play_tone">Play test tone</string>
+    <string name="action_stop_tone">Stop test tone</string>
+    <string name="action_mute_track">Mute test tone</string>
+    <string name="action_unmute_track">Unmute test tone</string>
+    <string name="routed_starting">Checking the output for %1$s…</string>
+    <string name="routed_stopping">Stopping the test tone…</string>
+    <string name="system_volume_fixed">This device has a fixed media volume.</string>
+    <string name="system_volume_dnd">%1$d%% · Android restricted the last change</string>
+    <string name="track_gain_label">Test tone volume · %1$d%%</string>
+    <string name="track_gain_muted">Test tone muted · saved volume %1$d%%</string>
+
+
+    <string name="app_catalog_loading">Loading available apps…</string>
+    <string name="app_catalog_failed">Apps could not be loaded. Close and reopen this list to try again.</string>
+    <string name="app_catalog_empty">No eligible apps are available.</string>
+    <string name="nav_audio">Audio</string>
+    <string name="nav_pc">Computer</string>
+    <string name="nav_settings">Settings</string>
+    <string name="system_volume_title">Phone media volume</string>
+    <string name="media_truncated">Showing the first 16 active players.</string>
+    <string name="owned_audio_focus">Prioritize SonicRoute playback</string>
+    <string name="focus_priority_summary">When previewing audio or listening to your PC, ask other players to yield audio focus.</string>
+    <string name="owned_focus_tracks">Local preview · %1$s\nComputer playback · %2$s</string>
+    <string name="owned_focus_mix">Mix with other audio</string>
+    <string name="owned_focus_idle">Idle</string>
+    <string name="owned_focus_held">Focus granted</string>
+    <string name="owned_focus_paused">Paused until audio focus returns</string>
+    <string name="owned_focus_lost">Stopped after losing audio focus</string>
+    <string name="owned_focus_denied">Android did not grant audio focus</string>
+    <string name="media_unavailable">Android could not open the media sessions. Check notification access.</string>
+    <string name="media_grant">Open notification access settings</string>
+    <string name="media_play">Play</string>
+    <string name="media_pause">Pause</string>
+    <string name="media_previous">Previous</string>
+    <string name="media_next">Next</string>
+    <string name="media_playing">Playing</string>
+    <string name="media_paused">Paused</string>
+    <string name="media_stopped">Stopped</string>
+    <string name="media_preparing">Buffering</string>
+    <string name="media_idle">Ready</string>
+    <string name="media_error">Player error</string>
+    <string name="media_permission_title">Media player controls</string>
+    <string name="settings_unavailable">Android could not open these settings.</string>
+    <string name="rule_add">Add rule</string>
+    <string name="rule_remove">Delete rule</string>
+    <string name="rule_save">Save</string>
+    <string name="rule_history">%1$s · %2$s</string>
+    <string name="rule_event">When this happens</string>
+    <string name="rule_level">Set phone media volume to %1$d%%</string>
+    <string name="rule_bluetooth_on">Bluetooth audio connects</string>
+    <string name="rule_bluetooth_off">Bluetooth audio disconnects</string>
+    <string name="rule_wired_on">Wired headphones connect</string>
+    <string name="rule_wired_off">Wired headphones disconnect</string>
+    <string name="rule_usb_on">USB audio connects</string>
+    <string name="rule_usb_off">USB audio disconnects</string>
+    <string name="rule_applied">Volume verified</string>
+    <string name="rule_already_set">Volume was already at this level</string>
+    <string name="rule_conflict">Conflicting rules paused. Edit the levels and enable again.</string>
+    <string name="rule_permission">Android denied the volume change. Check permission and enable again.</string>
+    <string name="rule_fixed">This device uses fixed volume. Enable again after changing the output.</string>
+    <string name="rule_rejected">Android did not confirm this volume. Enable again to retry on the next event.</string>
+    <string name="rule_delete_confirm">Delete the rule for %1$s?</string>
+    <string name="alias_allow">Link these connections</string>
+    <string name="alias_confirm">Allow %1$s to link this App connection with its existing ADB device?\nComputer key · %2$s</string>
+    <string name="alias_waiting">Approved for %1$s. Waiting for the same computer over ADB.\nComputer key · %2$s</string>
+    <string name="feedback_volume">Android could not apply the selected volume.</string>
+    <string name="revoke_confirmation">Remove trust for %1$s and disconnect its active sessions?</string>
+    <string name="media_share">Share player info and controls with paired PCs</string>
+    <string name="media_not_confirmed">The player did not confirm the action.</string>
+    <string name="volume_percent">%1$d%%</string>
+    <string name="output_offline">Saved device disconnected</string>
+    <string name="share_screen">Share an app or your screen</string>
+    <string name="screen_full_action">Share your entire screen</string>
+    <string name="screen_full_guide">Android will ask permission to share your entire screen with this computer.</string>
+    <string name="screen_scope_full">your entire screen</string>
+    <string name="screen_scope_selection">your selected content</string>
+    <string name="screen_stop">Stop sharing screen</string>
+    <string name="screen_guide">Choose a connected computer, then select what to share in the Android dialog.</string>
+    <string name="screen_waiting">Connecting to %1$s to show %2$s…</string>
+    <string name="screen_sending">Sharing %2$s with %1$s.</string>
+    <string name="screen_failed">Screen sharing could not start. Check the connection and try again.</string>
+    <string name="appearance_theme">Theme</string>
+    <string name="appearance_language">Language</string>
+    <string name="appearance_chinese" translatable="false">简体中文</string>
+    <string name="appearance_traditional_chinese" translatable="false">繁體中文</string>
+    <string name="appearance_english" translatable="false">English</string>
+    <string name="appearance_japanese" translatable="false">日本語</string>
+    <string name="appearance_korean" translatable="false">한국어</string>
+    <string name="appearance_german" translatable="false">Deutsch</string>
+    <string name="appearance_french" translatable="false">Français</string>
+    <string name="appearance_spanish" translatable="false">Español</string>
+    <string name="appearance_russian" translatable="false">Русский</string>
+    <string name="appearance_system">System default</string>
+    <string name="appearance_light">Light</string>
+    <string name="appearance_dark">Dark</string>
+    <string name="appearance_value">%1$s · %2$s</string>
+</resources>

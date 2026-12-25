@@ -1,0 +1,84 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/SonicRoute.Column"
+    android:paddingHorizontal="12dp"
+    android:paddingBottom="6dp">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginBottom="4dp"
+        android:background="@color/sonic_line"
+        android:importantForAccessibility="no" />
+
+    <Switch
+        android:id="@+id/floating_ball_enabled"
+        style="@style/SonicRoute.Switch"
+        android:saveEnabled="false"
+        android:text="@string/floating_ball_enable" />
+
+    <TextView
+        android:id="@+id/floating_ball_permission_hint"
+        style="@style/SonicRoute.Body"
+        android:layout_marginBottom="6dp"
+        android:accessibilityLiveRegion="polite"
+        android:text="@string/floating_ball_permission" />
+
+    <TextView
+        android:id="@+id/floating_ball_size_label"
+        style="@style/SonicRoute.Body"
+        android:labelFor="@id/floating_ball_size" />
+    <SeekBar
+        android:id="@+id/floating_ball_size"
+        style="@style/SonicRoute.Slider"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/touch_min_height"
+        android:saveEnabled="false" />
+
+    <TextView
+        android:id="@+id/floating_ball_opacity_label"
+        style="@style/SonicRoute.Body"
+        android:labelFor="@id/floating_ball_opacity" />
+    <SeekBar
+        android:id="@+id/floating_ball_opacity"
+        style="@style/SonicRoute.Slider"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/touch_min_height"
+        android:saveEnabled="false" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginVertical="2dp"
+        android:background="@color/sonic_line"
+        android:importantForAccessibility="no" />
+
+    <Switch
+        android:id="@+id/floating_ball_snap"
+        style="@style/SonicRoute.Switch"
+        android:saveEnabled="false"
+        android:text="@string/floating_ball_snap" />
+
+    <Switch
+        android:id="@+id/floating_ball_fade"
+        style="@style/SonicRoute.Switch"
+        android:saveEnabled="false"
+        android:text="@string/floating_ball_fade" />
+
+    <Switch
+        android:id="@+id/floating_ball_connected_only"
+        style="@style/SonicRoute.Switch"
+        android:saveEnabled="false"
+        android:text="@string/floating_ball_connected_only" />
+
+    <Switch
+        android:id="@+id/floating_ball_alerts"
+        style="@style/SonicRoute.Switch"
+        android:saveEnabled="false"
+        android:text="@string/floating_ball_alerts" />
+
+    <Button
+        android:id="@+id/floating_ball_reset_position"
+        style="@style/SonicRoute.ActionButton"
+        android:layout_marginTop="4dp"
+        android:text="@string/floating_ball_reset_position" />
+</LinearLayout>

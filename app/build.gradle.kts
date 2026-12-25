@@ -1,0 +1,28 @@
+plugins {
+    id("com.android.application")
+    kotlin("android")
+}
+
+android {
+    namespace = "org.sonicroute.app"
+    compileSdk = rootProject.extra["androidCompileSdk"] as Int
+    buildToolsVersion = rootProject.extra["androidBuildTools"] as String
+    defaultConfig {
+        applicationId = "org.sonicroute.app"
+        minSdk = rootProject.extra["androidMinSdk"] as Int
+        targetSdk = 35
+        testInstrumentationRunner = "org.sonicroute.app.test.LanInteropRunner"
+        versionCode = 8
+        versionName = "1.4.2-global"
+    }
+    buildFeatures {
+        buildConfig = true
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    kotlinOptions { jvmTarget = "17" }
+}
+
+dependencies { implementation(project(":platform")) }

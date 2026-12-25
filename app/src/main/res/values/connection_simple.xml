@@ -1,0 +1,62 @@
+<resources>
+    <style name="SonicRoute.ConsentText" parent="SonicRoute.Body">
+        <item name="android:textColor">@color/sonic_ink</item>
+        <item name="android:textIsSelectable">true</item>
+        <item name="android:accessibilityLiveRegion">polite</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+    <string name="pc_connection_options">Connection options</string>
+    <plurals name="pc_manage_pairing">
+        <item quantity="one">Manage pairing · %1$d computer</item>
+        <item quantity="other">Manage pairing · %1$d computers</item>
+    </plurals>
+    <string name="pc_pair_new">Pair another computer</string>
+    <string name="pc_discovery_help">In SonicRoute on your computer, open the Android connection page and find nearby phones.</string>
+    <string name="pc_discovery_named">In SonicRoute on your computer, find nearby phones on the Android connection page and choose %1$s.</string>
+    <string name="pc_compare_code">Check that %1$s shows this code.</string>
+    <string name="pc_codes_match">Codes match · Pair</string>
+    <string name="pc_wait_for_peer_confirmation">Confirmed. Waiting for %1$s to finish pairing.</string>
+    <string name="pc_invalid_code">The code for %1$s could not be verified. Start pairing again.</string>
+    <string name="pc_open_wifi">Open Wi-Fi settings</string>
+    <string name="pc_reconnect_steps">How to reconnect</string>
+    <string name="pc_reconnect_instructions">Connect both devices to the same network. In SonicRoute on your computer, open Devices, select this phone and choose Reconnect.</string>
+    <string name="pc_unpaired">Use the same local network as your computer.</string>
+    <string name="pc_starting">Starting the receiver…</string>
+    <string name="pc_connected_to">Connected to %1$s</string>
+    <string name="rules_empty_summary">Set the media volume when an audio device connects or disconnects.</string>
+    <string name="audio_app_request_from">%1$s wants to play audio from %2$s</string>
+    <string name="sharing_start_now">Share now</string>
+    <string name="pc_sharing_alert">Heads-up banner for PC requests</string>
+    <string name="pc_sharing_alert_hint">Pop up a quick banner when your computer requests phone audio or screen so you can confirm in one tap.</string>
+    <string name="pc_projection_keep_alive">Keep sharing authorization</string>
+    <string name="pc_projection_keep_alive_value">Keep sharing authorization · %1$s</string>
+    <string name="pc_projection_keep_alive_session">Entire connection session</string>
+    <string name="pc_projection_keep_alive_15m">15 minutes after stop</string>
+    <string name="pc_projection_keep_alive_1m">1 minute after stop</string>
+    <string name="pc_projection_standby_hint">Sharing authorization is ready for reuse during this session (not currently recording). Your PC can switch apps without prompting again.</string>
+    <string name="pc_revoke_projection">Revoke sharing authorization</string>
+    <string name="remote_input_accessibility_label">SonicRoute Remote Control</string>
+    <string name="remote_input_accessibility_description">Lets trusted paired computers tap, swipe, scroll, use navigation keys, and enter text only while you are actively sharing your screen with SonicRoute.</string>
+    <string name="pc_remote_input">Allow PC to control screen</string>
+    <string name="pc_remote_input_hint">Turn this on once so trusted computers can operate your phone during active screen sharing. Uses Shizuku/Root native input when available, or Accessibility Service.</string>
+    <string name="pc_remote_input_ready_privileged">Ready · Native input (Shizuku/Root) active during screen sharing.</string>
+    <string name="pc_remote_input_ready_a11y">Ready · Accessibility control active during screen sharing.</string>
+    <string name="pc_remote_input_miui_fallback">Ready via Accessibility · Native input was blocked by MIUI/HyperOS (enable USB debugging Security settings for full keyboard/multi-touch).</string>
+    <string name="pc_remote_input_miui_needed">Native input blocked by MIUI/HyperOS. Enable Accessibility Service below, or turn on USB debugging (Security settings) in Developer options.</string>
+    <string name="pc_remote_input_setup_needed">Enabled · Turn on Accessibility Service (or Shizuku/Root) to let your PC control the screen.</string>
+    <string name="pc_remote_input_active_fmt">%1$s is controlling this screen (%2$s). Tap Stop control anytime.</string>
+    <string name="pc_remote_input_paused">Remote control is paused while the phone is locked.</string>
+    <string name="pc_remote_input_engine_privileged">Native input</string>
+    <string name="pc_remote_input_engine_a11y">Accessibility</string>
+    <string name="pc_remote_input_setup_title">Enable remote screen control</string>
+    <string name="pc_remote_input_guide_api33">1. If Android dims the switch with \"Restricted setting\", tap Open app info, tap the top-right menu (⋮), and choose Allow restricted settings.\n2. Tap Open Accessibility settings and enable \"SonicRoute Remote Control\".\n\nTip: If you already use Shizuku or Root, SonicRoute automatically upgrades to full native input.</string>
+    <string name="pc_remote_input_guide_legacy">Tap Open Accessibility settings and enable \"SonicRoute Remote Control\".\n\nTip: If you already use Shizuku or Root, SonicRoute automatically upgrades to full native input.</string>
+    <string name="pc_remote_input_open_a11y">Open Accessibility settings</string>
+    <string name="pc_remote_input_open_app_info">Open app info</string>
+    <string name="pc_remote_input_stop_now">Stop control</string>
+    <string name="pc_preferences_title">Sharing &amp; control settings</string>
+    <string name="pc_preferences_control_on">PC control on</string>
+    <string name="pc_preferences_control_off">View only</string>
+    <string name="pc_preferences_auto_on">Auto-connect</string>
+    <string name="pc_mirror_clipboard">Allow this PC to read and write plain text while mirroring with this app in the foreground</string>
+</resources>

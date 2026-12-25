@@ -1,0 +1,54 @@
+<resources>
+    <string name="notification_local_title">SonicRoute local audio</string>
+    <string name="notification_local_preparing">Preparing %2$s for %1$s</string>
+    <string name="notification_local_playing">%1$s is playing on %2$s</string>
+    <string name="notification_local_copy">%1$s is also playing on %2$s</string>
+    <string name="notification_local_waiting">Waiting for %1$s to resume playback</string>
+    <string name="notification_local_restoring">Restoring the output for %1$s</string>
+    <string name="notification_local_selected_output">the selected device</string>
+    <string name="notification_local_gain_value">%1$s · Second output %2$d%%</string>
+    <string name="notification_copy_level">Second output volume %1$d%%</string>
+    <string name="notification_copy_decrease">Lower second output volume by 10 percentage points</string>
+    <string name="notification_copy_increase">Raise second output volume by 10 percentage points</string>
+    <string name="notification_copy_minus" translatable="false">−</string>
+    <string name="notification_copy_plus" translatable="false">+</string>
+    <string name="notification_local_copy_mute">Mute second output</string>
+    <string name="notification_local_copy_unmute">Restore to %1$d%%</string>
+    <string name="notification_local_copy_stop">Stop second output</string>
+    <string name="notification_local_restore_output">Restore system output</string>
+    <string name="notification_local_cancel_output">Cancel output switch</string>
+    <string name="notification_local_unavailable">Android could not keep this output running in the background. Open SonicRoute and select the output again.</string>
+    <string name="notification_local_rule_unavailable">Android could not start this output in the background. Open SonicRoute and enable the saved preference again.</string>
+    <string name="notification_pc_start">Listen to PC</string>
+    <string name="notification_pc_stop">Stop PC audio</string>
+    <string name="notification_screen_start">Cast screen</string>
+    <string name="notification_screen_stop">Stop casting</string>
+    <string name="notification_audio_start">Share phone audio</string>
+    <string name="notification_audio_stop">Stop sharing audio</string>
+    <string name="notification_open_pc">Connect a PC</string>
+    <string name="notification_continue">Review request</string>
+    <string name="notification_pc_waiting">Waiting for audio from %1$s</string>
+    <string name="notification_pc_playing">Playing audio from %1$s</string>
+    <string name="notification_screen_waiting">Waiting for %1$s to open the screen</string>
+    <string name="notification_screen_sending">Casting screen to %1$s</string>
+    <string name="notification_audio_waiting">Preparing phone audio for %1$s</string>
+    <string name="notification_audio_sending">Sharing phone audio with %1$s</string>
+    <string name="notification_pair_review">%1$s wants to pair. Tap to review.</string>
+    <string name="notification_pair_waiting">Waiting for pairing confirmation on %1$s</string>
+    <string name="notification_verify_connection">Tap to review a computer connection.</string>
+    <string name="notification_android_confirmation">Waiting for Android confirmation</string>
+    <string name="notification_request_screen_title">%1$s wants to view your screen</string>
+    <string name="notification_request_audio_title">%1$s wants to play phone audio</string>
+    <string name="notification_request_app_audio_title">%1$s wants to play %2$s audio</string>
+    <string name="notification_request_tap_hint">Tap Allow sharing to confirm directly without leaving your current app.</string>
+    <string name="notification_allow_sharing">Allow sharing</string>
+    <string name="notification_reject_sharing">Decline</string>
+    <string name="notification_projection_standby">Sharing permission ready for reuse (not recording)</string>
+    <string name="notification_revoke_projection">Revoke access</string>
+    <string name="notification_remote_input_active">%1$s is controlling this screen</string>
+    <string name="notification_remote_input_paused">Remote screen control paused while locked</string>
+    <string name="notification_stop_remote_input">Stop control</string>
+    <string name="notification_input_prompt_title">%1$s wants to control your screen</string>
+    <string name="notification_input_prompt_body">Open SonicRoute to turn on remote screen control during screen sharing.</string>
+    <string name="notification_open_remote_input">Turn on control</string>
+</resources>

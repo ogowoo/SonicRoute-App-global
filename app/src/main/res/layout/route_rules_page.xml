@@ -1,0 +1,29 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/panel_rules"
+    style="@style/SonicRoute.Column"
+    android:visibility="gone">
+
+    <TextView
+        android:id="@+id/rules_empty"
+        style="@style/SonicRoute.Body"
+        android:text="@string/rules_empty_summary" />
+
+    <Button
+        android:id="@+id/add_rule"
+        style="@style/SonicRoute.Primary"
+        android:layout_marginTop="8dp"
+        android:drawableStart="@drawable/ic_plus"
+        android:text="@string/rule_add" />
+
+    <LinearLayout
+        android:id="@+id/rule_list"
+        style="@style/SonicRoute.ListGroup"
+        android:orientation="vertical"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/rules_scope"
+        style="@style/SonicRoute.Body"
+        android:text="@string/rule_runtime_hint"
+        android:visibility="gone" />
+</LinearLayout>
